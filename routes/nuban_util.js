@@ -1,4 +1,4 @@
-var { NotFoundError } = require("restify-errors");
+routes var { NotFoundError } = require("restify-errors");
 
 const banks = [
   { name: "ACCESS BANK", code: "044" },
